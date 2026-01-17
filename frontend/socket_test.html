@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Socket Test</title>
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+</head>
+<body>
+  <h3>Socket Test</h3>
+
+  <script>
+    const socket = io("http://localhost:3000");
+
+    socket.on("user-1", (data) => {
+      console.log("🔔 Notification received:", data);
+    });
+  </script>
+</body>
+</html>
